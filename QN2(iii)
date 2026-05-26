@@ -1,0 +1,6 @@
+--iii) Details of all Male students in DCS
+
+SELECT *
+FROM students
+WHERE gender = 'Male'
+AND course = 'DCS';

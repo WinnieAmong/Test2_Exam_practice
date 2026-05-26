@@ -1,0 +1,3 @@
+---ii) Combine Last_Name and First_Name as Student_Name
+SELECT last_name || ' ' || first_name AS student_name
+FROM students;

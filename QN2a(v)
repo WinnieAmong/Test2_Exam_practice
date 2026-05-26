@@ -1,0 +1,6 @@
+--v) Male students born between 1980 and 1989
+
+SELECT *
+FROM students
+WHERE gender = 'Male'
+AND d_o_b BETWEEN '1980-01-01' AND '1989-12-31';

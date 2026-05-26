@@ -1,0 +1,20 @@
+CREATE TABLE students (
+    reg_no VARCHAR(10) PRIMARY KEY,
+    first_name VARCHAR(50),
+    last_name VARCHAR(50),
+    course VARCHAR(20),
+    gender VARCHAR(10),
+    d_o_b DATE
+)
+
+INSERT INTO students
+(reg_no, first_name, last_name, course, gender, d_o_b)
+VALUES
+('1/2016', 'John', 'Mutuku', 'DCS', 'Male', '1990-06-13'),
+
+('2/2016', 'Steve', 'KipKorir', 'DCS', 'Male', '1985-03-13'),
+
+('3/2016', 'Susan', 'Mutua', 'CIT', 'Female', '1986-11-19'),
+
+('4/2017', 'Steve', 'Kingori', 'DBIT', 'Male', '1978-03-01');
+
